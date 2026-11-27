@@ -1,0 +1,7 @@
+ticket_id,predicted_team
+click-lag,frontend
+queue-backlog,frontend
+quota-alert,frontend
+empty-menu,operations
+cold-worker,operations
+clipped-title,operations

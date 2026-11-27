@@ -1,0 +1,13 @@
+task_id,baseline,candidate
+fix-01,pass,pass
+fix-02,pass,pass
+fix-03,fail,pass
+fix-04,pass,timeout
+fix-05,pass,pass
+fix-06,fail,timeout
+fix-07,pass,pass
+fix-08,fail,pass
+fix-09,pass,timeout
+fix-10,pass,pass
+fix-11,fail,fail
+fix-12,pass,timeout
